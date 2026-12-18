@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "sequence": "00004",
+  "point_time": {
+    "unit": null,
+    "reference": null,
+    "header_reference": null,
+    "source": null
+  },
+  "calibration": {
+    "T_imu_lidar": null,
+    "imu_lidar_source": null,
+    "gps_antenna_in_imu_m": null,
+    "gps_lever_arm_source": null
+  },
+  "imu": {
+    "max_gap_ms": null,
+    "convention_source": null,
+    "time_offset_ns": 0
+  },
+  "gps": {
+    "unknown_covariance_sigma_m": null,
+    "noise_source": null,
+    "time_offset_ns": 0
+  },
+  "backend": {
+    "name": "lio-sam",
+    "revision": null,
+    "environment": "WSL",
+    "distribution": "Ubuntu"
+  }
+}

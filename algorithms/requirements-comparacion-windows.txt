@@ -1,0 +1,7 @@
+# Install locally with --target .local_deps; leave the existing SPF env unchanged.
+numpy==1.26.4
+scipy==1.14.1
+psutil==7.2.2
+matplotlib>=3.8,<4
+cgal==6.0.1.post202410241521
+pymeshlab==2025.7.post1

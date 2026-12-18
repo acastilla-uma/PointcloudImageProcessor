@@ -1,0 +1,48 @@
+{
+  "backend": "cartographer-rellis",
+  "sequence": "00004",
+  "T_imu_lidar": [
+    [
+      -0.9999999999999989,
+      7.179586503772429e-09,
+      5.3589793170057245e-08,
+      0.45000000193887874
+    ],
+    [
+      7.17958650377244e-09,
+      1.0000000000000002,
+      0.0,
+      0.0
+    ],
+    [
+      -5.358979317005726e-08,
+      3.847525557836993e-16,
+      -0.9999999999999987,
+      -0.10617999999999995
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "transform_source": "datos_rellys3d/raw/example_filtered.bag /tf_static chunk126448162: imu_link<-os1_frame<-ouster1/os1_sensor<-ouster1/os1_lidar; see .omx/context/calibracion-slam-example-merged.md",
+  "imu_source": "RELLIS official Cartographer consumes raw acceleration and angular velocity in imu_link; ignores orientation quaternion.",
+  "timestamp_source": "ROS header timestamps used directly, matching official baseline; no per-point deskew.",
+  "imu_time_offset_ns": 0,
+  "gps_time_offset_ns": 0,
+  "max_imu_gap_ms": 100,
+  "gps": {
+    "mode": "diagnostic",
+    "reference_point": null,
+    "reference_source": null,
+    "sigma_m": null,
+    "noise_source": null
+  },
+  "notes": [
+    "100 ms is an explicit runtime rejection threshold, not a measured sensor specification.",
+    "Transform belongs to example_filtered.bag sequence 00004; do not reuse for another rig.",
+    "GPS unknown covariance and physical INS reference prevent automatic fusion."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "sequence": "00004",
+  "point_time": {
+    "unit": null,
+    "reference": null,
+    "header_reference": null,
+    "source": null
+  },
+  "calibration": {
+    "T_imu_lidar": [
+      [
+        -0.9999999999999989,
+        7.179586503772429e-09,
+        5.3589793170057245e-08,
+        0.45000000193887874
+      ],
+      [
+        7.17958650377244e-09,
+        1.0000000000000002,
+        0.0,
+        0.0
+      ],
+      [
+        -5.358979317005726e-08,
+        3.847525557836993e-16,
+        -0.9999999999999987,
+        -0.10617999999999995
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "imu_lidar_source": "datos_rellys3d/raw/example_filtered.bag /tf_static chunk126448162: imu_link<-os1_frame<-ouster1/os1_sensor<-ouster1/os1_lidar; see .omx/context/calibracion-slam-example-merged.md",
+    "gps_antenna_in_imu_m": null,
+    "gps_lever_arm_source": null
+  },
+  "imu": {
+    "max_gap_ms": null,
+    "convention_source": null,
+    "time_offset_ns": 0
+  },
+  "gps": {
+    "unknown_covariance_sigma_m": null,
+    "noise_source": null,
+    "time_offset_ns": 0
+  },
+  "backend": {
+    "name": "lio-sam",
+    "revision": "0be1fbe6275fb8366d5b800af4fc8c76a885c869",
+    "environment": "WSL",
+    "distribution": "Ubuntu",
+    "repository": "https://github.com/TixiaoShan/LIO-SAM.git",
+    "revision_source": "git ls-remote HEAD queried 2026-11-04; not built or validated"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "upstream": "https://github.com/nv-tlabs/NKSR",
+  "branch": "public",
+  "commit": "e40336845e67761343a756788e5a98b827d4a143",
+  "nksr_version": "1.0.3",
+  "openvdb_commit": "7edd8cd86f105a01a41ad7b2bf59a81034cd79fb",
+  "eigen_commit": "1ac855c25dc4aa8453c8e18e0db55336b6bdd0ba",
+  "torch_requested": "2.7.0+cu128",
+  "torch_scatter_requested": "2.1.2+pt27cu128",
+  "numpy_verified": "1.26.4",
+  "python_pycg_verified": "1.0.3",
+  "runtime_default": "/home/alexc/pointcloud-nksr-venv",
+  "runtime_override": "NKSR_VENV",
+  "cuda_compiler": "12.8.61",
+  "checkpoint_url": "https://huggingface.co/heiwang1997/nksr-checkpoints/resolve/main/checkpoints/ks.pth",
+  "checkpoint_bytes": 57601367,
+  "checkpoint_sha256": "c2edb6437d6485c2ed48a756523849628f0c34e232c601113ff657db8714e955",
+  "checkpoint_local": "algorithms/torch_cache/hub/checkpoints/ks.pth",
+  "license": "https://github.com/nv-tlabs/NKSR/blob/public/LICENSE.txt",
+  "preserved_wheel_sha256": "42bfd290df3196eb036cdd2651d2db16bfd6f9bb343b0e5ddb6b06688a0f0159",
+  "preserved_wheel_bytes": 52732198,
+  "verified_cuda_arch": "sm_89"
+}
